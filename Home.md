@@ -1,7 +1,6 @@
 <div align="center">
   <img src="kitty-control.png" style="width:1059px;height:122px;">
 <br />Welcome to the kitty-control wiki!<br />
-  <img src="control-menu.png" style="width:1537px;height:809px;">
 </div>
 
 ## Overview
@@ -109,3 +108,12 @@ Sit back in your recliner with your [Framework laptop](https://frame.work/about)
 wireless mouse and keyboard, connected 4K Ultra HD TV, a refreshing beverage,
 and `kitty-control` at your fingertips.
 
+## Screenshot
+
+The main `kitty-control` interactive menu provides dynamically generated
+menu entries. For example, if either `kitty` or `kitty-control` have an
+available upgrade then menu entries to upgrade will be added.
+
+The `kitty-control` main menu:
+
+![Main Menu](control-menu.png)
