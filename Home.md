@@ -108,7 +108,7 @@ Sit back in your recliner with your [Framework laptop](https://frame.work/about)
 wireless mouse and keyboard, connected 4K Ultra HD TV, a refreshing beverage,
 and `kitty-control` at your fingertips.
 
-## Screenshot
+## Screenshots
 
 The main `kitty-control` interactive menu provides dynamically generated
 menu entries. For example, if either `kitty` or `kitty-control` have an
@@ -117,3 +117,7 @@ available upgrade then menu entries to upgrade will be added.
 The `kitty-control` main menu:
 
 ![Main Menu](control-menu.png)
+
+The `kitty` window info selection sub-menu:
+
+![Window Info](list-windows.png)
