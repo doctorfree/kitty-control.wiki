@@ -118,6 +118,10 @@ The `kitty-control` main menu:
 
 ![Main Menu](control-menu.png)
 
+The `kitty` configuration selection sub-menu:
+
+![Window Info](select-conf.png)
+
 The `kitty` window info selection sub-menu:
 
 ![Window Info](list-windows.png)
