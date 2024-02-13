@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="kitty-control.png" style="width:1059px;height:122px;">
+  <img src="kitty-control.png" style="width:1377px;height:164px;">
 <br />Welcome to the kitty-control wiki!<br />
 </div>
 
