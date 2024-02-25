@@ -125,3 +125,7 @@ The `kitty` configuration selection sub-menu:
 The `kitty` window info selection sub-menu:
 
 ![Window Info](list-windows.png)
+
+The `kitty` documentation selection menu:
+
+![Documentation Selection](doc-menu.png)
